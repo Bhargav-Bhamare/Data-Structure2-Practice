@@ -13,10 +13,6 @@ int main(){
 
 
 
-
-
-
-
     for(j=0;j<m;j++)
       if(text[i+j]!=pat[j]) break;
     if(j==m) cout<<"Found at Index: "<<i;
