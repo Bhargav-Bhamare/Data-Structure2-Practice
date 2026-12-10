@@ -8,9 +8,6 @@ int main(){
 
 
 
-
-
-
   
 
   string text="hello world", pat="world";
