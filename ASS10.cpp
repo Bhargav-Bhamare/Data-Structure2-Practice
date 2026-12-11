@@ -10,9 +10,6 @@ int main(){
 
 
 
-
-
-
   string text="hello world", pat="world";
   int n=text.size(), m=pat.size();
   for(int i=0;i<=n-m;i++){
