@@ -13,9 +13,7 @@ public class ASS1 {
                 temp[k] = arr[j];
                 j++;
             }
-            k++;
-       
-
+            k++;       
         }
         
         while(i<=mid){
