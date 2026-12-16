@@ -12,8 +12,6 @@ public class ASS1 {
 
 
 
-
-
                 
                 temp[k] = arr[i];
                 i++;
