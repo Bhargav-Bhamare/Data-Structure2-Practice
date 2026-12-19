@@ -6,8 +6,6 @@ using namespace std;
 
 
 
-ll
-
 
 int main(){
   string text="hello world", pat="world";
