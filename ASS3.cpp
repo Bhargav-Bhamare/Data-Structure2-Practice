@@ -9,6 +9,11 @@ public:
         data = val;
         left = right = NULL;
         
+
+
+
+
+
     }
 };
 class BST {
