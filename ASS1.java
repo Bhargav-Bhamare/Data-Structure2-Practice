@@ -4,7 +4,7 @@ public class ASS1 {
         int temp[] = new int[ei-si+1];
 
        int i = si    
-                           int j = mid+1;
+       int j = mid+1;
        int k =0;
       while(i<= mid && j<= ei){
             if(arr[i] < arr[j]){
