@@ -9,6 +9,13 @@ public class ASS1 {
             if(arr[i] < arr[j]){
                 temp[k] = arr[i];
                 i++;
+
+
+
+
+
+
+
             }else{
                 temp[k] = arr[j];
                 j++;
