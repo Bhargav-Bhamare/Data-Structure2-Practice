@@ -5,8 +5,7 @@ public class ASS1 {
 
 
 
-
-     int i = si    
+    int i = si    
        int j = mid+1;
        int k =0;
       while(i<= mid && j<= ei){
