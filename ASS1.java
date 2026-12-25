@@ -11,6 +11,17 @@ public class ASS1 {
                 i++
 
 
+
+
+
+
+
+
+
+
+
+
+
             }else{
                 temp[k] = arr[j];
                 j++;
