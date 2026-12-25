@@ -20,8 +20,6 @@ public class ASS1 {
 
 
 
-
-
             }else{
                 temp[k] = arr[j];
                 j++;
