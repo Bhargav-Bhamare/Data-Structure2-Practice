@@ -14,9 +14,6 @@ public class
 
 
 
-
-
-
             System.out.println("transfer disk " + n + " from " + src + " to " + dest); 
             return;           
         } 
